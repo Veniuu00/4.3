@@ -46,10 +46,12 @@ K6. Kiedy `notatki.md` nie istnieje, to program uruchamia się z pustą listą i
 K7. Kiedy uruchomię polecenie `dotnet build`, to kompilacja kończy się bez
     błędów.
     Sprawdzenie: odczytać wynik polecenia.
+K8. Kiedy `notatki.md` jest zablokowany przez inną aplikację w chwili zapisu,
+    to program nie zmienia pliku i pokazuje komunikat o nieudanym zapisaniu.
+    Sprawdzenie: otworzyć plik z blokadą zapisu, spróbować zapisać notatkę i
+    porównać zawartość pliku.
 
 ## Do ustalenia
-- [DO USTALENIA] Co ma się stać, gdy `notatki.md` jest otwarty lub blokowany przez
-  inną aplikację w chwili zapisu?
-- [DO USTALENIA] Jak program ma reagować na pozostałe linie tekstu, które nie są
-  nagłówkiem ani treścią żadnego wpisu?
+- Brak otwartych pytań. Nieprawidłowe linie poza wpisami są ignorowane podczas
+  odczytu i nie są nadpisywane przy następnym zapisaniu.
 

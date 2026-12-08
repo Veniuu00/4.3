@@ -1,0 +1,43 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Notatnik.MainWindow"
+        Title="Notatnik"
+        Width="800" Height="450">
+    <Grid ColumnDefinitions="320,*" Margin="12">
+        <Grid Grid.Column="0" RowDefinitions="Auto,Auto,Auto,*" Margin="0,0,12,0">
+            <TextBox Name="TitleBox"
+                     PlaceholderText="Tytuł"
+                     MaxLength="200"
+                     Margin="0,0,0,8"/>
+            <TextBox Name="ContentBox"
+                     Grid.Row="1"
+                     PlaceholderText="Treść"
+                     AcceptsReturn="True"
+                     Height="140"
+                     TextWrapping="Wrap"
+                     Margin="0,0,0,8"/>
+            <Button Name="SaveButton"
+                    Grid.Row="2"
+                    Content="Zapisz notatkę"
+                    IsEnabled="False"
+                    HorizontalAlignment="Stretch"
+                    HorizontalContentAlignment="Center"
+                    Margin="0,0,0,8"/>
+            <ListBox Name="NotesList" Grid.Row="3"/>
+        </Grid>
+
+        <Border Grid.Column="1"
+                BorderBrush="#CCCCCC"
+                BorderThickness="1"
+                CornerRadius="4"
+                Padding="12">
+            <ScrollViewer>
+                <TextBlock Name="PreviewText"
+                           TextWrapping="Wrap"/>
+            </ScrollViewer>
+        </Border>
+    </Grid>
+</Window>
